@@ -1,0 +1,40 @@
+/* Paleta de Atlas Security: acento verde-azulado sobre fondos oscuros */
+:root {
+	--sl-color-accent-low: #0b3a36;
+	--sl-color-accent: #14b8a6;
+	--sl-color-accent-high: #a7f3eb;
+	--sl-color-gray-1: #e8edf2;
+	--sl-color-gray-2: #c2ccd6;
+	--sl-color-gray-3: #8a99a8;
+	--sl-color-gray-4: #556372;
+	--sl-color-gray-5: #34404c;
+	--sl-color-gray-6: #1c2530;
+	--sl-color-black: #0d131a;
+}
+
+:root[data-theme='light'] {
+	--sl-color-accent-low: #ccfbf1;
+	--sl-color-accent: #0f766e;
+	--sl-color-accent-high: #134e4a;
+	--sl-color-white: #0d131a;
+	--sl-color-gray-1: #1c2530;
+	--sl-color-gray-2: #34404c;
+	--sl-color-gray-3: #556372;
+	--sl-color-gray-4: #8a99a8;
+	--sl-color-gray-5: #c2ccd6;
+	--sl-color-gray-6: #e8edf2;
+	--sl-color-gray-7: #f4f7f9;
+	--sl-color-black: #ffffff;
+}
+
+/* Los árboles del mapa son anchos: letra algo menor para que quepan mejor */
+.sl-markdown-content pre {
+	font-size: 0.8rem;
+	line-height: 1.5;
+}
+
+/* Tablas largas: que no se salgan de la página */
+.sl-markdown-content table {
+	display: block;
+	overflow-x: auto;
+}

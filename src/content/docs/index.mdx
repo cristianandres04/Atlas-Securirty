@@ -1,0 +1,47 @@
+---
+title: Atlas Security
+description: La búsqueda del Atlas de la Seguridad de la Información.
+template: splash
+hero:
+  tagline: La búsqueda del Atlas de la Seguridad de la Información. Lo que aprendo, cómo lo aprendo y dónde me equivoqué, todo en un solo lugar.
+  actions:
+    - text: Ver el mapa
+      link: mapa/
+      icon: right-arrow
+    - text: Leer la bitácora
+      link: bitacora/
+      icon: open-book
+      variant: minimal
+---
+
+import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+## Secciones
+
+<CardGrid>
+	<LinkCard
+		title="Mapa"
+		description="Todas las ramas de la seguridad de la información: niveles, especialidades, roles, herramientas y certificaciones."
+		href="mapa/"
+	/>
+	<LinkCard
+		title="Bitácora"
+		description="Entradas con fecha: qué hice, qué falló y cómo lo resolví. Para volver atrás cuando me estanque."
+		href="bitacora/"
+	/>
+	<LinkCard
+		title="Guías"
+		description="Tutoriales limpios y paso a paso, pensados para enseñarle a otra persona."
+		href="guias/"
+	/>
+	<LinkCard
+		title="Laboratorios"
+		description="Write-ups de máquinas y retos en plataformas autorizadas."
+		href="laboratorios/"
+	/>
+	<LinkCard
+		title="Proyectos"
+		description="Herramientas, scripts y montajes propios, con capturas y código."
+		href="proyectos/"
+	/>
+</CardGrid>
